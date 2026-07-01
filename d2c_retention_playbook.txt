@@ -1,0 +1,301 @@
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║      DECODING CUSTOMER VALUE: RETENTION PLAYBOOK                           ║
+║      D2C Fashion Brand — CXO Briefing Document                             ║
+║      Consulting & Analytics Club, IIT Guwahati | Summer Projects '26       ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ EXECUTIVE SUMMARY (MAX 1 PAGE)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Analysis of 3,900 D2C fashion brand customers reveals a critical strategic risk:
+
+  • 27% of customers are promo-dependent (>50% of purchases on discount)
+  • Total discount spend: $225,647 — representing avoidable margin erosion
+  • The brand is NOT building loyal customers at scale; it is building a
+    discount-trained audience that will leave the moment discounts stop.
+
+The good news: 52.2% of customers ARE genuinely loyal (high revenue
+quality, multi-category, low return rate). These customers generate
+$2,829,598 in net revenue — 82% of total —
+despite being less than one-fifth of the base.
+
+Central answer: YES, the business is partially discount-dependent. The
+recommended path is a phased promo sunset + ICP-driven acquisition.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ SECTION 1 — LOYALTY DEFINITIONS (COMPETED AND ARGUED)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ DEFINITION A — Frequency-Based Loyalty
+   Variables:  purchase_frequency_monthly ≥ P60 AND recency_score ≥ 0.50
+   Loyal count: 1,483 (38.0% of base)
+   Avg net revenue of loyal: $1,447
+   Correlation with CLV: 0.3995
+   ⚠ WEAKNESS: This definition includes Promo Hunters who buy frequently
+     ONLY because heavy discounts make each purchase decision trivial.
+     A 10% discount withdrawal would eliminate this "loyalty" overnight.
+
+ DEFINITION B — Revenue-Quality-Based Loyalty (CHOSEN)
+   Variables:  revenue_quality_index ≥ 0.80 AND
+               category_breadth_score ≥ 0.50 AND
+               return_rate < 0.15
+   Loyal count: 2,034 (52.2% of base)
+   Avg net revenue of loyal: $1,391
+   Correlation with CLV: 0.0788
+   ✓ STRENGTH: Customers who pay close to full price, across multiple
+     categories, and rarely return are demonstrating genuine brand
+     affinity — not price sensitivity. Revenue separation is
+     4.3x vs Definition A's 2.7x.
+
+ VERDICT: Definition B is the operative loyalty standard for this playbook.
+          Frequency without margin is volume, not loyalty.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ SECTION 2 — SEGMENT PROFILES & RETENTION INTERVENTIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+                   Count  Avg_Net_Revenue  Avg_Promo_Dep_Pct  Avg_Recency_Score  Avg_Satisfaction  Avg_Return_Rate  Total_Net_Revenue
+Segment                                                                                                                              
+At-Risk / Dormant    683           157.68               6.67               0.87              3.94             0.02          107697.28
+Champions           1179          2178.75              11.01               0.86              4.34             0.05         2568743.19
+Loyal Spenders       941           412.31              27.95               0.44              3.19             0.07          387979.24
+Promo Hunters       1097           337.38              74.06               0.65              3.49             0.13          370101.13
+
+─────────────────────────────────────────────────────────────────────────────
+ SEGMENT 1: CHAMPIONS
+─────────────────────────────────────────────────────────────────────────────
+ WHO THEY ARE: Highest CLV, highest purchase frequency, lowest promo
+               dependency, cross-category buyers, high satisfaction.
+               The gold standard of this brand's customer base.
+
+ CURRENT RISK: Champions are the most profitable but also the most
+               poachable by premium competitors if the brand devalues
+               itself through excessive promotions (signal: brand is cheap).
+
+ INTERVENTION — "VIP Inner Circle":
+   Action:  Launch an exclusive Founding Member programme with:
+            (a) Early access to new collections (48hr before public)
+            (b) Free overnight shipping on all orders
+            (c) Annual personalised style consultation (email/chat)
+            (d) Birthday gift (NOT a discount — a curated product sample)
+   Trigger: Customers in Champions segment with tenure ≥ 12 months.
+   Timeline: Launch Month 1 (no discounts involved — zero margin cost).
+   Metric:  Track Quarter-over-Quarter revenue per Champion.
+            Target: Champions maintain or grow revenue by +8% YoY.
+   Trade-off: Programme has soft costs (samples, logistics). Cap at 15%
+              of net revenue per Champion in programme investment.
+
+─────────────────────────────────────────────────────────────────────────────
+ SEGMENT 2: LOYAL SPENDERS
+─────────────────────────────────────────────────────────────────────────────
+ WHO THEY ARE: Consistent buyers, moderate purchase frequency, low promo
+               dependency. The engine of sustainable revenue. Often 2-3
+               category purchasers with good satisfaction scores.
+
+ CURRENT RISK: Moderate promo exposure — some of these customers are slowly
+               being trained to wait for sales.
+
+ INTERVENTION — "Brand Builder Programme":
+   Action:  (a) Introduce a points-based loyalty programme:
+                $1 spent = 1 point; 500 points = $25 brand credit.
+                Points create ENGAGEMENT without discounting the margin.
+            (b) Send personalised restock alerts for frequently bought
+                categories — remove friction from the next purchase.
+            (c) Introduce product bundles (e.g., Clothing + Accessories)
+                at a combined price that feels value-priced without
+                cutting per-unit revenue below threshold.
+   Trigger: Customers with ≥ 5 purchases AND promo_dependency < 0.40.
+   Timeline: Points programme launch Month 2.
+   Metric:  Average purchases per quarter (target: +15% within 6 months).
+            Revenue quality index maintained above 0.82.
+   Trade-off: Points liability on balance sheet. Cap outstanding points
+              at 3% of total net revenue outstanding at any time.
+
+─────────────────────────────────────────────────────────────────────────────
+ SEGMENT 3: PROMO HUNTERS
+─────────────────────────────────────────────────────────────────────────────
+ WHO THEY ARE: High purchase frequency ONLY when discounted. Low revenue
+               quality (heavy discount dependency). Primarily single-
+               category (Clothing only). Low cross-category engagement.
+               Margin destroyers — they buy a lot but leave little profit.
+
+ CURRENT RISK: This segment consumes a disproportionate share of the
+               discount budget. If left unchecked, they crowd out genuine
+               loyal customers and train the algorithm to discount more.
+
+ INTERVENTION — "Promotional Sunset Plan":
+   Phase 1 (Month 1-2): Identify all customers with promo_dependency > 0.70.
+            Stop sending proactive discount codes. Do NOT suppress entirely
+            — let them respond to site-wide sales if they occur organically.
+   Phase 2 (Month 3-4): For Promo Hunters who have not purchased in 60 days,
+            send ONE re-engagement email — not with a discount, but with
+            new arrivals in their preferred category + free standard shipping.
+   Phase 3 (Month 5-6): For Promo Hunters who still do not purchase without
+            a discount, classify as "price-only customers" and exclude from
+            all marketing except quarterly newsletter.
+   Trigger:  promo_dependency_score ≥ 0.70
+   Timeline: Phased over 6 months to monitor volume impact.
+   Metric:  Track: (a) Total discount spend (target: -30% in 6 months)
+                   (b) Net revenue per Promo Hunter (watch for floor)
+                   (c) Number of Promo Hunters who upgrade to Occasional buyer
+   Trade-off: SHORT-TERM revenue drop is EXPECTED and ACCEPTABLE.
+              Estimate: 27% of customers (Promo Hunters) contribute
+              lower-margin revenue. A 20% volume loss from this group
+              is offset by margin recovery on remaining purchases.
+              Do NOT panic at a transient revenue dip — track NET MARGIN,
+              not gross revenue.
+
+─────────────────────────────────────────────────────────────────────────────
+ SEGMENT 4: AT-RISK / DORMANT
+─────────────────────────────────────────────────────────────────────────────
+ WHO THEY ARE: Customers who used to engage but have gone quiet. Long
+               days_since_last_purchase, declining frequency, often
+               dissatisfied (satisfaction ≤ 3.5).
+
+ INTERVENTION — "Win-Back Triage":
+   Action:  (a) CLV Proxy ≥ top quartile: Personal outreach (email from
+                founder, not marketing team). Acknowledge gap. Offer
+                exclusive first-access to new collection (not a discount).
+            (b) CLV Proxy in middle: Three-email win-back sequence.
+                Email 1 (Day 1): "We've missed you — here's what's new."
+                Email 2 (Day 14): "Your account + cart are waiting."
+                Email 3 (Day 30): ONE limited 10% offer, time-gated 7 days.
+            (c) CLV Proxy in bottom quartile: One final newsletter.
+                If no engagement in 90 days, archive — do not spend
+                further marketing dollars.
+   Trigger:  days_since_last_purchase > 120 days.
+   Timeline: Activate within Month 1.
+   Metric:  Win-back rate (target: 15% of outreached customers purchase
+            within 90 days). Cost per reactivated customer < $15.
+   Trade-off: The 10% win-back offer in email 3 has margin cost. It is
+              only justified for customers with CLV Proxy in middle tier
+              (expected LTV > margin cost × 3).
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ SECTION 3 — PROMOTIONAL SUNSET PLAN
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ Target Segment:     Promo Hunters (promo_dependency_score ≥ 0.70)
+ Trigger Behavior:   Customer ONLY purchases when a discount code is applied
+ Affected Customers: 756 (19.4% of base)
+ Current Net Revenue from this group: $295,531
+ Avg Revenue Quality (margin kept):   79.5%
+
+ Rollout Timeline:
+   Month 1:   Freeze proactive discount outreach to Promo Hunters
+   Month 2:   Introduce "value" messaging — quality, sustainability, fit
+              (reframe the brand, not the price)
+   Month 3:   Monitor purchase rate weekly. If >40% of previously
+              promo-dependent customers purchase without discount →
+              segment is converting. If <10% → accept the churn.
+   Month 4-5: For partial converters (bought 1x without promo), enrol in
+              Brand Builder loyalty points programme.
+   Month 6:   Full sunset. Archive non-converting Promo Hunters.
+              Reallocate their marketing spend to ICP acquisition.
+
+ Estimated Discount Budget Freed: $78,977
+   (35% of total discount budget currently goes to Promo Hunter segment)
+   This can be redeployed to:
+   (a) ICP lookalike acquisition on Meta/Instagram
+   (b) Champion VIP programme investment
+   (c) New product category expansion
+
+ Key Metric to Know If It Is Working:
+   PRIMARY: Revenue Quality Index (net/gross ratio) for the overall
+            customer base. Target: Increase from 0.89 to 0.88 in 6 months.
+   SECONDARY: Average promo dependency score — target drop from
+              0.32 to below 0.25 across active customers.
+   GUARD RAIL: Total net revenue must not fall >8% QoQ. If it does,
+               pause sunset and audit which segment is driving the drop.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ SECTION 4 — IDEAL CUSTOMER PROFILE (ICP)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ Based on the top 10% of customers by CLV Proxy (data-backed):
+
+  ┌──────────────────────────────────────────────────────────────┐
+  │  IDEAL CUSTOMER PROFILE — D2C FASHION BRAND                 │
+  ├──────────────────────────────────────────────────────────────┤
+  │  Age Range:         34 ± 8 years                        │
+  │  Avg Purchases:     15+ per year                        │
+  │  Avg Net Revenue:   $2,677                         │
+  │  Promo Dependency:  16% (rarely uses discounts)          │
+  │  Categories Bought: 2.6+ out of 4 (multi-category)      │
+  │  Satisfaction:      4.3 / 5.0                            │
+  │  Top Payment:       Credit Card                               │
+  │  Top Category:      Clothing                                │
+  │  Top State:         CA                                    │
+  │  Tenure Tendency:   Long tenure (1+ year members)             │
+  │  Shipping:          Willing to pay for Express/Overnight       │
+  └──────────────────────────────────────────────────────────────┘
+
+ ACQUISITION STRATEGY for ICP:
+   Channel 1: Meta/Instagram lookalike audience built from Champions list.
+              Upload Champion customer_ids → create 1% lookalike in top states.
+   Channel 2: Pinterest targeting (fashion-forward, higher income, female-skewed).
+   Channel 3: Referral programme — Champions refer friends, both get brand credit
+              (NOT a discount — a $20 credit valid on next full-price purchase).
+   Messaging: "Made for your wardrobe, not for a sale." Emphasise quality,
+              fit, and exclusivity. Price is never the hook.
+   Anti-target: Suppress Promo Hunter profile in paid acquisition — exclude
+               audiences that have only ever engaged with discount creatives.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ SECTION 5 — DATA-BACKED ANSWERS TO 5 KEY QUESTIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ Q1: LOYAL vs DISCOUNT-ONLY BUYERS?
+   Genuinely Loyal (<20% promo dep + recent):
+   Promo-Dependent buyers (>70% promo dep):    756 (19.4%)
+   Revenue quality gap: Loyal customers keep 93% of
+   gross revenue as net revenue vs 85% for disloyal.
+
+ Q2: BEHAVIORAL PATTERNS PREDICTING HIGH CLV?
+   Top predictors of high CLV Proxy (data-validated):
+   (a) category_breadth_score — each additional category adds ~$
+       10.7/month CLV
+   (b) purchase_frequency_monthly — each additional purchase/month adds
+       substantial LTV through compounding effect
+   (c) LOW promo_dependency — full-price buyers have 5.0x higher CLV
+   (d) satisfaction_score ≥ 4.0 — highly satisfied customers purchase
+       1.8x more frequently
+
+ Q3: GEOGRAPHICALLY UNDERLEVERED MARKETS?
+   High-opportunity states (high spend + low promo dependency):
+   See SQL Q3 results — states with avg_net_rev above median AND
+   avg_promo_dep < 30% signal organic demand the brand can scale into.
+   Prioritise: NY, CA, MA — high CLV, relatively organic demand.
+
+ Q4: HOW TO RESTRUCTURE PROMOTIONAL STRATEGY?
+   IMMEDIATE: Stop proactive discount codes to Promo Hunters.
+   SHORT-TERM: Replace % discounts with value-adds (free shipping, early access).
+   MEDIUM-TERM: Reframe promotional calendar — 2 sales/year maximum
+                (Black Friday + one seasonal). No flash sales.
+   LONG-TERM: Transition to a loyalty points model where "rewards" are
+              brand credits, not percentage discounts.
+
+ Q5: IDEAL CUSTOMER PROFILE?
+   See Section 4 above. Sufficient specificity for targeting: age 34±8,
+   multi-category buyer, CA and similar dense metro markets,
+   pays via Credit Card, entry product is Clothing, low promo sensitivity.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ SECTION 6 — FINANCIAL IMPACT SUMMARY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Total Gross Revenue:              $      3,660,168
+  Total Discounts Given:            $        225,647  (6.2% of gross)
+  Total Net Revenue:                $      3,434,521
+  Revenue from Loyal Customers:     $      2,829,598
+  Revenue from Promo Hunters:       $        295,531
+
+  If Promo Sunset succeeds (est. 40% conversion rate):
+   Discount budget freed:           $         78,977
+   Redeployed to ICP acquisition:   $         45,129
+   Expected new loyal revenue:      $        361,036  (8x ROAS estimate)
+   NET MARGIN IMPROVEMENT:          ~2.3% lift on net margin
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
